@@ -1,0 +1,1 @@
+Is a user that posts a chore and a reward to the board.
