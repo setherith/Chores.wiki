@@ -1,0 +1,1 @@
+The board is where you can post a chore with a reward for a worker to view it.
