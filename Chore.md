@@ -1,0 +1,1 @@
+A chore is a task that needs to be completed.
