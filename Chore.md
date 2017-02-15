@@ -1,1 +1,1 @@
-A chore is a task that needs to be completed.
+A chore is a task that needs to be completed. But if posted to the board then the chore must have a corresponding reward.
