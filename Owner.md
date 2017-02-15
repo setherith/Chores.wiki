@@ -1,1 +1,1 @@
-Is a user that posts a chore and a reward to the board.
+Is a [user](./user) that posts a [chore](./chore) and a [reward](./reward) to the [board](./board).
