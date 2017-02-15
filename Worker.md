@@ -1,0 +1,1 @@
+Is a user that accepts a chore from the board and completes the task for the reward.
